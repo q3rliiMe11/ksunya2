@@ -13,7 +13,7 @@ from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import Message, CallbackQuery, InlineKeyboardMarkup, InlineKeyboardButton
 import aiohttp
 
-TOKEN = os.getenv('BOT_TOKEN', '9090194410:AAEGGJE4H3KxhTSHDGEgZebGqNGaM5Z4Xso')
+TOKEN = os.getenv('BOT_TOKEN', '9090194410:AAGoLmD3GXo-FsgNkuUSrs27cCoTAl97Pd0')
 OWNER_ID = int(os.getenv('OWNER_ID', '8915989373'))
 AI_KEY = os.getenv('GROQ_API_KEY', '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')
 AI_MODEL = 'openai/gpt-oss-120b'
